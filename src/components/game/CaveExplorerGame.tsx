@@ -9,6 +9,7 @@ import MissionComplete from '../ui/MissionComplete';
 import GameStoryOverlay from './GameStoryOverlay';
 import { GAME_STORIES } from '../../data/gameStories';
 import { GameOverOverlay, LivesDisplay } from './GameLives';
+import { assetUrl } from '../../utils/assetUrl';
 
 type CaveObject = (typeof CAVE_EXPLORER_SCENES)[number]['objects'][number];
 const NOTICE_TIME = 750;
@@ -203,7 +204,7 @@ export default function CaveExplorerGame({ onComplete }: { onComplete: () => voi
         return <button key={option} disabled={answerState === 'correct'} onClick={()=>answer(option)} className={`glass-panel p-3 text-left transition-colors ${feedbackClass}`}>{option}</button>;
       })}</div></motion.div></motion.div>}</AnimatePresence>
 
-      {complete && <div className="fixed inset-0 z-40 bg-cover bg-center" style={{backgroundImage:"url('/images/games/cave-explorer/backgrounds/camp-reconstruction.webp')"}}><div className="absolute inset-0 bg-black/45"/><div className="glass-panel absolute bottom-6 left-6 max-w-md p-5"><div className="flex items-center gap-2 text-glow-cyan"><Eye size={18}/> POSSIBLE RECONSTRUCTION</div><h2 className="mt-2 text-2xl font-bold">WHAT LIFE MAY HAVE LOOKED LIKE</h2><p className="mt-2 text-white/65">This scene is a careful game reconstruction, not exact archaeological evidence.</p></div><MissionComplete result={{grammar:3,logic:3,exploration:3,starsEarned:3,factUnlocked:getFactById('human-2')}} onContinue={onComplete}/></div>}
+      {complete && <div className="fixed inset-0 z-40 bg-cover bg-center" style={{backgroundImage:`url(${assetUrl('images/games/cave-explorer/backgrounds/camp-reconstruction.webp')})`}}><div className="absolute inset-0 bg-black/45"/><div className="glass-panel absolute bottom-6 left-6 max-w-md p-5"><div className="flex items-center gap-2 text-glow-cyan"><Eye size={18}/> POSSIBLE RECONSTRUCTION</div><h2 className="mt-2 text-2xl font-bold">WHAT LIFE MAY HAVE LOOKED LIKE</h2><p className="mt-2 text-white/65">This scene is a careful game reconstruction, not exact archaeological evidence.</p></div><MissionComplete result={{grammar:3,logic:3,exploration:3,starsEarned:3,factUnlocked:getFactById('human-2')}} onContinue={onComplete}/></div>}
       {showGameOver && <GameOverOverlay onRetry={retryMission}/>} 
     </div>
   );

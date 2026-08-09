@@ -1,4 +1,5 @@
 import type { Era, Fact } from '../types';
+import { assetUrl } from '../utils/assetUrl';
 
 export const ERAS: Era[] = [
   {
@@ -9,9 +10,9 @@ export const ERAS: Era[] = [
     year: '66 million years ago',
     description: 'Run through the prehistoric jungle. Choose correct grammar to jump, duck, and survive.',
     grammarFocus: ['was / were', 'could', 'Past Simple', "didn't + verb"],
-    image: '/images/era-dinosaurs-hero.png',
-    heroImage: '/images/era-dinosaurs-hero.png',
-    gameBackground: '/images/game-dinosaurs-explore.png',
+    image: assetUrl('images/era-dinosaurs-hero.png'),
+    heroImage: assetUrl('images/era-dinosaurs-hero.png'),
+    gameBackground: assetUrl('images/game-dinosaurs-explore.png'),
     color: '#22c55e',
     missions: [
       {
@@ -32,9 +33,9 @@ export const ERAS: Era[] = [
     year: '50,000 – 10,000 BC',
     description: 'Discover how early humans survived. Find resources and make fire before night falls.',
     grammarFocus: ['had', "didn't have", 'could', 'Past Simple'],
-    image: '/images/era-humans-hero.png',
-    heroImage: '/images/era-humans-hero.png',
-    gameBackground: '/images/era-humans-hero.png',
+    image: assetUrl('images/era-humans-hero.png'),
+    heroImage: assetUrl('images/era-humans-hero.png'),
+    gameBackground: assetUrl('images/era-humans-hero.png'),
     color: '#f97316',
     missions: [
       {
@@ -55,9 +56,9 @@ export const ERAS: Era[] = [
     year: '1800 – 1900',
     description: 'Watch a city change from horses to trains. Compare then and now.',
     grammarFocus: ['used to', 'Past Simple', 'comparatives'],
-    image: '/images/era-industrial-hero.png',
-    heroImage: '/images/era-industrial-hero.png',
-    gameBackground: '/images/era-industrial-hero.png',
+    image: assetUrl('images/era-industrial-hero.png'),
+    heroImage: assetUrl('images/era-industrial-hero.png'),
+    gameBackground: assetUrl('images/era-industrial-hero.png'),
     color: '#a855f7',
     missions: [
       {
@@ -73,15 +74,15 @@ export const ERAS: Era[] = [
 ];
 
 export const FACTS: Fact[] = [
-  { id: 'dino-1', eraId: 'dinosaurs', category: 'DINOSAURS', year: '66 million years ago', text: 'The last dinosaurs disappeared about 66 million years ago.', image: '/images/era-dinosaurs-hero.png' },
-  { id: 'dino-2', eraId: 'dinosaurs', category: 'DINOSAURS', year: '150 million years ago', text: 'Some dinosaurs were very big, but others were small like birds.', image: '/images/era-dinosaurs-hero.png' },
-  { id: 'dino-3', eraId: 'dinosaurs', category: 'DINOSAURS', year: 'Prehistoric', text: 'Dinosaurs lived near rivers and forests where they could find food and water.', image: '/images/era-dinosaurs-hero.png' },
-  { id: 'human-1', eraId: 'humans', category: 'HUMANS', year: '40,000 BC', text: 'Early humans made fire to stay warm and cook food.', image: '/images/era-humans-hero.png' },
-  { id: 'human-2', eraId: 'humans', category: 'HUMANS', year: '30,000 BC', text: 'They used stone tools to cut wood and prepare food.', image: '/images/era-humans-hero.png' },
-  { id: 'human-3', eraId: 'humans', category: 'HUMANS', year: '20,000 BC', text: 'Early people lived in caves and small camps near water.', image: '/images/era-humans-hero.png' },
-  { id: 'industrial-1', eraId: 'industrial', category: 'INVENTIONS', year: '1825', text: 'The first public railway opened in England in 1825.', image: '/images/era-industrial-hero.png' },
-  { id: 'industrial-2', eraId: 'industrial', category: 'INVENTIONS', year: '1837', text: 'People used to travel by horse, but trains were faster.', image: '/images/era-industrial-hero.png' },
-  { id: 'industrial-3', eraId: 'industrial', category: 'INVENTIONS', year: '1876', text: 'The telegraph let people send messages across long distances.', image: '/images/era-industrial-hero.png' },
+  { id: 'dino-1', eraId: 'dinosaurs', category: 'DINOSAURS', year: '66 million years ago', text: 'The last dinosaurs disappeared about 66 million years ago.', image: assetUrl('images/era-dinosaurs-hero.png') },
+  { id: 'dino-2', eraId: 'dinosaurs', category: 'DINOSAURS', year: '150 million years ago', text: 'Some dinosaurs were very big, but others were small like birds.', image: assetUrl('images/era-dinosaurs-hero.png') },
+  { id: 'dino-3', eraId: 'dinosaurs', category: 'DINOSAURS', year: 'Prehistoric', text: 'Dinosaurs lived near rivers and forests where they could find food and water.', image: assetUrl('images/era-dinosaurs-hero.png') },
+  { id: 'human-1', eraId: 'humans', category: 'HUMANS', year: '40,000 BC', text: 'Early humans made fire to stay warm and cook food.', image: assetUrl('images/era-humans-hero.png') },
+  { id: 'human-2', eraId: 'humans', category: 'HUMANS', year: '30,000 BC', text: 'They used stone tools to cut wood and prepare food.', image: assetUrl('images/era-humans-hero.png') },
+  { id: 'human-3', eraId: 'humans', category: 'HUMANS', year: '20,000 BC', text: 'Early people lived in caves and small camps near water.', image: assetUrl('images/era-humans-hero.png') },
+  { id: 'industrial-1', eraId: 'industrial', category: 'INVENTIONS', year: '1825', text: 'The first public railway opened in England in 1825.', image: assetUrl('images/era-industrial-hero.png') },
+  { id: 'industrial-2', eraId: 'industrial', category: 'INVENTIONS', year: '1837', text: 'People used to travel by horse, but trains were faster.', image: assetUrl('images/era-industrial-hero.png') },
+  { id: 'industrial-3', eraId: 'industrial', category: 'INVENTIONS', year: '1876', text: 'The telegraph let people send messages across long distances.', image: assetUrl('images/era-industrial-hero.png') },
 ];
 
 export function getEraById(id: string): Era | undefined {

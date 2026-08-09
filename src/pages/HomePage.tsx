@@ -9,6 +9,7 @@ import ProgressPanel from '../components/ui/ProgressPanel';
 import TimeMachineTransition from '../components/ui/TimeMachineTransition';
 import { useAudio } from '../context/AudioContext';
 import { useProgress } from '../context/ProgressContext';
+import { assetUrl } from '../utils/assetUrl';
 
 export default function HomePage() {
   const [activeIndex, setActiveIndex] = useState(0);
@@ -42,7 +43,7 @@ export default function HomePage() {
       <section className="relative min-h-[70vh] flex items-center overflow-hidden">
         <div className="absolute inset-0">
           <img
-            src="/images/home-earth-hero.png"
+            src={assetUrl('images/home-earth-hero.png')}
             alt="Earth from space"
             className="w-full h-full object-cover opacity-40"
           />

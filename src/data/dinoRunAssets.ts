@@ -1,22 +1,22 @@
 /** Dino Run game image assets — sprites use transparent PNG (except background) */
 export const DINO_RUN_ASSETS = {
-  background: '/images/dino-run/dino-run-bg.png',
+  background: assetUrl('images/dino-run/dino-run-bg.png'),
   levelBackgrounds: [
-    '/images/dino-run/level-jungle.png',
-    '/images/dino-run/level-volcano.png',
-    '/images/dino-run/level-swamp.png',
-    '/images/dino-run/level-meteor.png',
+    assetUrl('images/dino-run/level-jungle.png'),
+    assetUrl('images/dino-run/level-volcano.png'),
+    assetUrl('images/dino-run/level-swamp.png'),
+    assetUrl('images/dino-run/level-meteor.png'),
   ],
-  treesBack: '/images/dino-run/dino-run-trees-back.png',
-  ground: '/images/dino-run/dino-run-ground.png',
-  player: '/images/dino-run/dino-player.png',
+  treesBack: assetUrl('images/dino-run/dino-run-trees-back.png'),
+  ground: assetUrl('images/dino-run/dino-run-ground.png'),
+  player: assetUrl('images/dino-run/dino-player.png'),
   obstacles: {
-    rock: '/images/dino-run/obstacle-rock.png',
-    river: '/images/dino-run/obstacle-river.png',
-    log: '/images/dino-run/obstacle-log.png',
-    eggs: '/images/dino-run/obstacle-eggs.png',
-    bush: '/images/dino-run/obstacle-bush.png',
-    dino: '/images/dino-run/obstacle-big-dino.png',
+    rock: assetUrl('images/dino-run/obstacle-rock.png'),
+    river: assetUrl('images/dino-run/obstacle-river.png'),
+    log: assetUrl('images/dino-run/obstacle-log.png'),
+    eggs: assetUrl('images/dino-run/obstacle-eggs.png'),
+    bush: assetUrl('images/dino-run/obstacle-bush.png'),
+    dino: assetUrl('images/dino-run/obstacle-big-dino.png'),
   },
 } as const;
 
@@ -33,3 +33,4 @@ export const OBSTACLE_SIZES: Record<
 };
 
 export const PLAYER_SIZE = { width: 300, height: 172 };
+import { assetUrl } from '../utils/assetUrl';

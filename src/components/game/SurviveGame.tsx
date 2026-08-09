@@ -6,6 +6,7 @@ import { getFactById } from '../../data/eras';
 import type { MissionResult } from '../../types';
 import { useAudio } from '../../context/AudioContext';
 import { useProgress } from '../../context/ProgressContext';
+import { assetUrl } from '../../utils/assetUrl';
 import MissionComplete from '../ui/MissionComplete';
 import { TimeMachineAssistant } from '../ui/TimeMachineTransition';
 
@@ -68,7 +69,7 @@ export default function SurviveGame({ onComplete }: SurviveGameProps) {
 
       <div className="flex-1 relative">
         <img
-          src="/images/game-dinosaurs-explore.png"
+          src={assetUrl('images/game-dinosaurs-explore.png')}
           alt="Prehistoric landscape"
           className="w-full h-full object-cover absolute inset-0"
         />
